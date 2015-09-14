@@ -10,7 +10,7 @@ A CFD can be useful for identifying bottlenecks. If your chart contains an area 
 
 The Control Chart can show the cycle time (or lead time) for your product, version or sprint. It takes the time spent by each issue in a particular status (or statuses), and maps it over a specified period of time. The average, rolling average and standard deviation (coming soon) for this data.
 
-- Here are some of the ways that you could use a Control Chart:
+Here are some of the ways that you could use a Control Chart:
 - Analyse your team's past performance in a retrospective
 - Measure the effect of a process change on your team's productivity
 - Provide external stakeholders with visibility of your team's performance
