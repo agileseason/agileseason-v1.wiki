@@ -3,3 +3,5 @@
 ###Bootcamp
 
 [Board features](https://github.com/agileseason/agileseason/wiki/Board-features)
+
+[Kanban metrics](https://github.com/agileseason/agileseason/wiki/Kanban-metrics)
