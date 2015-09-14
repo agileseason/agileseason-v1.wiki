@@ -2,4 +2,4 @@
 
 ###Bootcamp
 
-* [Ready to next stage](https://agileseason.com)
+[Board features](https://github.com/agileseason/agileseason/wiki/Board-features)
