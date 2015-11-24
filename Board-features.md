@@ -9,3 +9,7 @@ You can mark the issues with the "ready to next stage" label. After you move the
 You can configure column for auto-closing issues.
 
 ![Example of the process](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/autoclose_issue.gif)
+
+#### Board Markdown Export
+Can try at our board https://agileseason.com/boards/agileseason/agileseason
+![Example](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/board_markdown_export.png)
