@@ -10,6 +10,9 @@ You can configure column for auto-closing issues.
 
 ![Example of the process](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/autoclose_issue.gif)
 
+#### Read-only access
+You can find option in settings to allow read-only access to private board. It's works for private and public GitHub repositories.
+
 #### Board Markdown Export
 Can try at our board https://agileseason.com/boards/agileseason/agileseason
 ![Example](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/board_markdown_export.png)
