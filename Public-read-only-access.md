@@ -1,0 +1,1 @@
+You can find option in settings to allow read-only access to private board. It's works for private and public GitHub repositories.
