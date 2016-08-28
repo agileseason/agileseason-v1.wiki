@@ -1,8 +1,4 @@
-#### Ready to next stage button
-
-You can mark the issues with the "ready to next stage" label. After you move the issue, the `ready` label will be removed automatically.
-
-![Example of the process](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/ready_to_next_stage_2.gif)
+#### [Ready to next stage button](https://github.com/agileseason/agileseason/wiki/Ready-to-next-stage-button)
 
 #### [Auto-closing issues](https://github.com/agileseason/agileseason/wiki/Auto-closing-issues)
 
@@ -11,6 +7,4 @@ You can find option in settings to allow read-only access to private board. It's
 
 #### [Issues due dates](https://github.com/agileseason/agileseason/wiki/Issues-due-dates)
 
-#### Board Markdown Export
-Can try at [our](https://agileseason.com/boards/agileseason/agileseason) board https://agileseason.com/boards/agileseason/agileseason/exports
-![Example](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/board_markdown_export.png)
+#### [Board Markdown Export](https://github.com/agileseason/agileseason/wiki/Board-Markdown-Export)
