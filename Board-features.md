@@ -4,11 +4,7 @@ You can mark the issues with the "ready to next stage" label. After you move the
 
 ![Example of the process](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/ready_to_next_stage_2.gif)
 
-#### Auto-closing issues
-
-You can configure column for auto-closing issues.
-
-![Example of the process](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/board_features/autoclose_issue.gif)
+#### [Auto-closing issues](https://github.com/agileseason/agileseason/wiki/Auto-closing-issues)
 
 #### Public read-only access
 You can find option in settings to allow read-only access to private board. It's works for private and public GitHub repositories.
