@@ -13,7 +13,7 @@ You can configure column for auto-closing issues.
 #### Public read-only access
 You can find option in settings to allow read-only access to private board. It's works for private and public GitHub repositories.
 
-#### Issues due dates
+#### [Issues due dates](https://github.com/agileseason/agileseason/wiki/Issues-due-dates)
 
 #### Board Markdown Export
 Can try at [our](https://agileseason.com/boards/agileseason/agileseason) board https://agileseason.com/boards/agileseason/agileseason/exports
