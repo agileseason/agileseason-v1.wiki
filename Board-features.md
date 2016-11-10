@@ -7,3 +7,5 @@
 #### [Issues due dates](https://github.com/agileseason/agileseason/wiki/Issues-due-dates)
 
 #### [Board Markdown Export](https://github.com/agileseason/agileseason/wiki/Board-Markdown-Export)
+
+#### [Keyboard Shortcuts](https://github.com/agileseason/agileseason/wiki/Keyboard-shortcuts)
