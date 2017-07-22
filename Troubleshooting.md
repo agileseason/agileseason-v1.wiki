@@ -8,5 +8,13 @@ But if you are already signed in:
 3. Sign in agileseason.com again and grant access for your organizations that you need [2].
 
 #### Screenshot 1
+
+![Example of the hird party application access policy](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/troubleshooting/1_third_party_application_access_policy.png)
+
 #### Screenshot 2
+![Example of the authorize application](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/troubleshooting/2_authorize_application.png)
+
+
 #### Screenshot 3
+![Example of the authorized oauth apps](https://raw.githubusercontent.com/agileseason/agileseason/master/doc/help/troubleshooting/3_authorized_oauth_apps.png)
+
